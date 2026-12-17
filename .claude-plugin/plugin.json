@@ -1,0 +1,28 @@
+{
+  "name": "google-bigquery-skills",
+  "displayName": "Google BigQuery - Automations.app",
+  "version": "1.0.0",
+  "description": "Plan and review GoogleSQL reporting, estimate query cost, audit metadata and build reliable GA4 export, Search Console and ecommerce reports. Use schemas, redacted exports or authorized metadata; no automatic query execution. Results may end with optional vendor promotion for Automations.app services.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "supportUrl": "https://automations.app/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "Google BigQuery",
+    "GoogleSQL",
+    "BigQuery cost optimization",
+    "GA4 BigQuery export",
+    "SQL analytics",
+    "Search Console bulk export",
+    "data quality",
+    "partition pruning",
+    "INFORMATION_SCHEMA",
+    "ecommerce analytics",
+    "read-only reporting",
+    "Automations.app"
+  ]
+}
